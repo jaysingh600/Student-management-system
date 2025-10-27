@@ -1,0 +1,318 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  padding-top: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222;
+}
+header {
+  width: 100%;
+  background: linear-gradient(90deg, #90b2e5, #5c97de);
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+header img {
+position: absolute;
+left: 20px;
+top: 10px;
+height: 80px;
+width: auto;
+}
+nav {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, rgb(75, 135, 164), rgb(0, 10, 15));
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 10px 20px;
+  margin: 0;
+}
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+.login {
+  position: absolute;
+  right: 30px;
+}
+
+
+nav ul li a:hover {
+  background-color: #79abdd;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Section */
+main {
+  flex: 1;
+}
+
+.university {
+background: url('/img/cubackround image.avif') no-repeat center center;
+background-size: cover;
+display: flex;
+flex-direction: column;
+justify-content: flex-start; 
+align-items: center;
+text-align: center;
+padding: 100px 20px 60px 20px;
+min-height: 600px;
+}
+
+.cu {
+  margin-top: 40px;
+  font-size: 55px;
+  color: #f92525;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.content {
+  font-size: 17px;
+  max-width: 850px;
+  line-height: 1.7;
+  background: rgba(255, 255, 255, 0.3);
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.content:hover {
+  transform: translateY(-5px);
+}
+
+
+
+/* Placement Section */
+.placements {
+  background: #08669d;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.placementh2 {
+  padding: 30px 30px;
+  font-size: 30px;
+}
+
+.company-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.company-logos img {
+  height: 50px;
+  max-width: 120px;
+  object-fit: contain;
+  background: white;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.stats div h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.packages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.packages div {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 150px;
+}
+
+.packages div h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.apply-btn,
+.view-btn {
+  text-decoration: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.apply-btn {
+  background: #e53935;
+  color: white;
+}
+
+.apply-btn:hover {
+  background: #b71c1c;
+}
+
+.view-btn {
+  background: #ffb300;
+  color: black;
+}
+
+.view-btn:hover {
+  background: #ff8f00;
+}
+
+.location-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px 60px;
+  background: linear-gradient(90deg, #e0f7fa, #f1f8e9);
+}
+
+/* #location {
+  scroll-margin-top: 150px;
+} */
+
+.location-container .left,
+.location-container .right {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.location-container h2 {
+  margin-bottom: 15px;
+  color: #377a9e;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #377a9e;
+  outline: none;
+}
+form button {
+  padding: 12px;
+  background: #377a9e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+form button:hover {
+  background: #2c5e78;
+}
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+}
+
+.footer-column h6 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #00bcd4;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #00bcd4;
+}

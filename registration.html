@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Application Form</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+      line-height: 1.6;
+    }
+
+    header {
+      width: 100%;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      background: linear-gradient(90deg, #5bafc0, #2da9ec);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header img {
+      position: absolute;
+      left: 20px;
+      height: 70px;
+      width: auto;
+    }
+
+    .header-text {
+      text-align: center;
+    }
+
+    nav {
+      /* margin-top: 108px; <-- REMOVE THIS LINE */
+      background-color: #2da9ec;
+      border-top: 3px solid #004d40;
+      border-bottom: 3px solid #004d40;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+      transition: background 0.3s, color 0.3s;
+      border-radius: 5px;
+    }
+
+    nav ul li a:hover {
+      background: #0f85d9;
+      color: #fff9c4;
+    }
+
+    .container2 {
+      background-color: #ffffff;
+      margin: 50px auto 40px;
+      max-width: 750px;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .container2 h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #43aeeb;
+    }
+
+    fieldset {
+      border: 2px solid #3cb6de;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: #f9fdfd;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    legend {
+      font-size: 18px;
+      font-weight: bold;
+      color: #3eaeeb;
+      padding: 0 10px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin: 12px 0;
+    }
+
+    .form-group label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: #3cb6de;
+      box-shadow: 0 0 8px rgba(0, 121, 107, 0.4);
+      outline: none;
+    }
+
+    .form-inline {
+      display: flex;
+      gap: 10px;
+    }
+
+    .form-inline .form-group {
+      flex: 1;
+    }
+
+    .button {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .button button {
+      background: #3cb6de;
+      color: white;
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .button button:hover {
+      background: #004d40;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+    }
+
+    footer {
+      background-color: #000;
+      color: #fff;
+      padding: 40px 60px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-column {
+      flex: 1 1 200px;
+    }
+
+    .footer-column h6 {
+      font-size: 16px;
+      margin-bottom: 15px;
+      color: #00bcd4;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer-column ul li a {
+      color: #ccc;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    .footer-column ul li a:hover {
+      color: #00bcd4;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="/img/Chandigarh-University-CU-Logo-Vector.svg-.png" alt="CU Logo">
+    <div class="header-text">
+      <h1>Computer Science Department</h1>
+      <h2>Student Information System</h2>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="/experiment3/index.html">Home</a></li>
+      <li><a href="/experiment3/BCA.html">BCA Student Profile</a></li>
+      <li><a href="/experiment3/MCA.html">MCA Student Profile</a></li>
+      <li><a href="/experiment3/registration.html">Student Registration</a></li>
+    </ul>
+  </nav>
+
+  <div class="container2" onsubmit="showSucess(event)">
+    <form action="submit.php" method="post" enctype="multipart/form-data">
+      <h2>Registration Form</h2>
+
+      <!-- Student Information -->
+      <fieldset>
+        <legend>Student Information</legend>
+
+
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" name="fname" placeholder="Enter First Name...." required>
+          </div>
+
+          <div class="form-group">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" name="lname" placeholder="Last Name...." required>
+          </div>
+        </div>
+
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="Enter Email...." required>
+          </div>
+
+        </div>
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="photo">Upload Profile Picture *</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required>
+          </div>
+          <div class="form-group">
+            <label for="pmobile">Mobile No *</label>
+            <input type="tel" id="pmobile" name="pmobile" placeholder="Contact Number" pattern="[0-9]{10}" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Gender:</label>
+          <div class="gender-options">
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label>
+                      
+          </div>
+        </div>
+
+      </fieldset>
+
+      <!-- Parent Information -->
+      <fieldset>
+        <legend>Parent Information</legend>
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="father">Father's Name *</label>
+            <input type="text" id="father" name="father" placeholder="Enter father Name...." required>
+          </div>
+          <div class="form-group">
+            <label for="fmobile">Father's Mobile *</label>
+            <input type="tel" id="fmobile" name="fmobile" placeholder="Contact Number" pattern="[0-9]{10}" required>
+          </div>
+        </div>
+
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="mother">Mother's Name *</label>
+            <input type="text" id="mother" name="mother" placeholder="Enter Mother Name...." required>
+          </div>
+          <div class="form-group">
+            <label for="mmobile">Mother's Mobile *</label>
+            <input type="tel" id="mmobile" name="mmobile" placeholder="Contact Number" pattern="[0-9]{10}" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Address -->
+      <fieldset>
+        <legend>Address</legend>
+        <div class="form-group">
+          <label for="street">Street Address *</label>
+          <textarea name="street" id="street" placeholder="Enter Your Address....."></textarea>
+        </div>
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="city">City *</label>
+            <input type="text" id="city" name="city" placeholder="Enter City Name...." required>
+          </div>
+          <div class="form-group">
+            <label for="state">State *</label>
+            <input type="text" id="state" name="state" placeholder="Enter State Name...." required>
+          </div>
+        </div>
+        <div class="form-inline">
+          <div class="form-group">
+            <label for="country">Country *</label>
+            <select id="country" name="country" required>
+              <option value="">Select Country</option>
+              <option value="India">India</option>
+              <option value="USA">USA</option>
+              <option value="UK">United Kingdom</option>
+              <option value="Canada">Canada</option>
+              <option value="Australia">Australia</option>
+              <option value="Japan">Japan</option>
+              <option value="Germany">Germany</option>
+              <option value="France">France</option>
+              <option value="China">China</option>
+              <option value="Brazil">Brazil</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="zip">Pin Code *</label>
+            <input type="text" id="zip" name="zip" placeholder="Enter Pincode...." pattern="[0-9]{6}" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Academic Information -->
+      <fieldset>
+        <legend>Academic Information</legend>
+
+        <div class="form-inline">
+
+          <div class="form-group">
+            <label for="tenth">10th Percentage *</label>
+            <input type="number" id="tenth" name="tenth" placeholder="%" required>
+          </div>
+          <div class="form-group">
+            <label for="twelfth">12th Percentage *</label>
+            <input type="number" id="twelfth" name="twelfth" placeholder="%" required>
+          </div>
+          <div class="form-group">
+            <label for="graduation">Graduation Percentage</label>
+            <input type="number" id="graduation" name="graduation" placeholder="%">
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Courses -->
+      <fieldset>
+        <legend>Courses</legend>
+        <div class="form-group">
+          <label for="course">Select Course *</label>
+          <select id="course" name="course" required>
+            <option value="">Select Course</option>
+            <option value="mcageneral">MCA (General)</option>
+            <option value="mcaaiml">MCA (AIML)</option>
+            <option value="mcaccd">MCA (CCD)</option>
+            <option value="mcadatascience">MCA (Data Science)</option>
+            <option value="bcageneral">BCA (General)</option>
+            <option value="bcaarvr">BCA (AR/VR)</option>
+            <option value="bcauiux">BCA (UI/UX)</option>
+            <option value="bcadatascience">BCA (Data Science)</option>
+            <option value="bsccomputerscience">B.Sc (Computer Science)</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Submit Buttons -->
+      <div class="button">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="window.location.href='/experiment3/SIF.html'">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h6>Apply Here</h6>
+        <ul>
+          <li><a href="#">CU Admission</a></li>
+          <li><a href="#">CU Education Loan</a></li>
+          <li><a href="#">CU Scholarship</a></li>
+          <li><a href="#">CU Admission Office</a></li>
+          <li><a href="#">CU Student Feedback</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6>Learn Here</h6>
+        <ul>
+          <li><a href="#">IQAC</a></li>
+          <li><a href="#">Other Committees</a></li>
+          <li><a href="#">Pay Fee Online</a></li>
+          <li><a href="#">Teaching Practices</a></li>
+          <li><a href="#">CU Placement</a></li>
+          <li><a href="#">NIRF Rankings 2025</a></li>
+          <li><a href="#">CU Unnao Campus</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h6>Live Here</h6>
+        <ul>
+          <li><a href="#">CU Hostels</a></li>
+          <li><a href="#">CU Transport</a></li>
+          <li><a href="#">CU Sports</a></li>
+          <li><a href="#">Cultural Activities</a></li>
+          <li><a href="#">CU Libraries</a></li>
+          <li><a href="#">CU Blog</a></li>
+          <li><a href="#">CU News</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script>
+    function showSucess(event) {
+      event.preventDefault();
+      alert("Registration is sucessfull");
+    }
+  </script>
+</body>
+
+</html>
